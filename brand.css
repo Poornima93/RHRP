@@ -53,6 +53,13 @@
 .interest-options input, .consent input { accent-color: #e84d00; }
 .button-submit { background: #ffbf1f; color: #4b200c; }
 .button-submit:hover { background: #ffd347; color: #4b200c; }
+.button-whatsapp { background: #fff0df; color: #b63c0a; border-color: #f1b88a; }
+.button-whatsapp:hover { background: #ffe0bf; border-color: #e84d00; }
+.wa-icon { color: #e84d00; }
+.phone-input > span { color: #6b3d27; }
+.field-hint, .required-note { color: #8c6b58; }
+.interest-options label, .consent { color: #69482f; }
+.form-footnote { color: #7f5a45; }
 .participant-card { background: linear-gradient(120deg, #e75b0b, #b63a0d 60%, #74210f); border-color: #f3b92c; }
 .participant-card:after { content: ""; width: 190px; height: 190px; top: 42px; right: -16px; background: url("assets/rhrp-logo.png") center / contain no-repeat; opacity: .14; }
 .mini-mark { object-fit: contain; border: 0; border-radius: 0; }
