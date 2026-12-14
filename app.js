@@ -55,12 +55,12 @@ document.querySelector('#download-card').addEventListener('click', async () => {
   canvas.height = 700;
   const ctx = canvas.getContext('2d');
   const bg = ctx.createLinearGradient(0, 0, 1200, 700);
-  bg.addColorStop(0, '#3b0a0a');
-  bg.addColorStop(1, '#7f1d1d');
+  bg.addColorStop(0, '#e75b0b');
+  bg.addColorStop(1, '#74210f');
   roundedRect(ctx, 4, 4, 1192, 692, 24);
   ctx.fillStyle = bg;
   ctx.fill();
-  ctx.strokeStyle = '#d4a017';
+  ctx.strokeStyle = '#f3b92c';
   ctx.lineWidth = 4;
   ctx.stroke();
   ctx.fillStyle = '#ffffff08';
