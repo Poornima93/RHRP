@@ -20,8 +20,8 @@
 .site-header nav > a:not(.nav-cta):hover { color: #e84d00; }
 .nav-cta { border-color: #e84d00; color: #b63809; }
 .hero { background: linear-gradient(90deg, #ed5a08 0%, #d94400 48.25%, #74210f 48.35%, #69200f 100%); }
-.hero h1 em, .register-intro h2 em { color: #ffd43b; }
-.hero h1 i, .hero-meta b { color: #ffd43b; }
+.hero h1, .hero h1 em, .hero h1 i { color: #ffbf1f; }
+.register-intro h2 em, .hero-meta b { color: #ffd43b; }
 .hero-title { color: #fff0d5; }
 .button-primary { background: #ffbf1f; color: #4b200c; }
 .button-primary:hover { background: #ffd347; color: #4b200c; }
