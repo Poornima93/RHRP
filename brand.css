@@ -1,0 +1,73 @@
+:root {
+  --green: #5c1414;
+  --green-deep: #3b0a0a;
+  --green-soft: #7f1d1d;
+  --gold: #ea580c;
+  --gold-light: #fbbf24;
+  --cream: #fff8ec;
+  --ink: #3b0a0a;
+  --muted: #73554a;
+  --line: #f1dfcb;
+}
+
+.announcement { background: #3b0a0a; color: #fcd34d; }
+.live-dot { background: #fbbf24; box-shadow: 0 0 0 4px #fbbf2428; }
+.site-header { background: #fff9ee; border-bottom-color: #f4ddc0; }
+.brand-mark { border-color: #d4a017; color: #c2410c; }
+.brand-logo { object-fit: contain; border: 0; padding: 0; background: transparent; }
+.brand small { color: #7f1d1d; letter-spacing: .04em; }
+.site-header nav { color: #5c1414; }
+.site-header nav > a:not(.nav-cta):hover { color: #ea580c; }
+.nav-cta { border-color: #f97316; color: #9a3412; }
+.hero { background: radial-gradient(ellipse at 78% 48%, #7f1d1d 0, #5c1414 37%, #3b0a0a 75%); }
+.hero h1 em, .register-intro h2 em { color: #fbbf24; }
+.hero h1 i, .hero-meta b { color: #fbbf24; }
+.hero-title { color: #fed7aa; }
+.button-primary { background: #ea580c; color: #fff; }
+.button-primary:hover { background: #c2410c; }
+.text-link span { color: #fbbf24; }
+.hero-meta { color: #f5d7c8; }
+.hero-meta b { color: #fbbf24; }
+.meta-line { background: #c98b74; }
+.scroll-cue { color: #e7bca9; }
+.scroll-cue span:after { background: #fbbf24; }
+.event-icon { color: #c2410c; border-color: #f3c99e; }
+.event-cell small { color: #8a6d5c; }
+.event-cell strong { color: #5c1414; }
+.target-number { color: #9a3412; }
+.target-number span { color: #ea580c; }
+.section-heading h2, .highlight-card h3 { color: #5c1414; }
+.section-heading h2 em { color: #c2410c; }
+.section-label { color: #c2410c; }
+.highlight-icon, .card-index { color: #c2410c; }
+.highlight-card { background: #fffdf8; border-color: #f1dfcb; }
+.highlight-card:hover { border-color: #f3b68b; }
+.register-section { background: #5c1414; }
+.light-label, .register-intro h2 em { color: #fbbf24; }
+.free-callout > span { border-color: #fbbf24; color: #fcd34d; }
+.free-callout strong, .secure-note span { color: #fcd34d; }
+.form-panel { background: #fffdf8; }
+.form-step { color: #c2410c; }
+.field label, .field-label { color: #5c1414; }
+.field input:focus, .field select:focus, .phone-input:focus-within { border-color: #ea580c; box-shadow: 0 0 0 3px #ea580c20; }
+.interest-options input, .consent input { accent-color: #c2410c; }
+.button-submit { background: #c2410c; color: #fff; }
+.button-submit:hover { background: #9a3412; }
+.participant-card { background: linear-gradient(125deg, #3b0a0a, #5c1414 70%, #7f1d1d); border-color: #d4a017; }
+.participant-card:after { content: ""; width: 190px; height: 190px; top: 42px; right: -16px; background: url("assets/rhrp-logo.png") center / contain no-repeat; opacity: .14; }
+.mini-mark { object-fit: contain; border: 0; border-radius: 0; }
+.poster-symbol { width: 58px; height: 58px; object-fit: contain; margin: 5px 0 1px; }
+.result-copy .section-label { color: #c2410c; }
+.card-result { background: #fff4e3; }
+.success-mark { background: #fff0d4; color: #9a3412; }
+.closing-quote p { color: #5c1414; }
+.closing-quote > span { color: #ea580c; }
+.site-footer { background: #3b0a0a; }
+.footer-brand .brand-mark { border-color: transparent; color: #fcd34d; }
+.footer-contact span, .footer-bottom span { color: #fbbf24; }
+.footer-brand small, .footer-contact a, .footer-bottom { color: #f5d7c8; }
+
+@media print {
+  .participant-card { background: linear-gradient(125deg, #3b0a0a, #5c1414 70%, #7f1d1d); }
+}
+

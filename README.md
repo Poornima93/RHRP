@@ -18,6 +18,8 @@ Set `PORT` to choose a different local port.
 
 - `index.html` — page content and form
 - `styles.css` — responsive visual styles
+- `brand.css` — RHRP website color palette and brand mark styling
+- `assets/rhrp-logo.png` — official logo from [rhrp.in](https://www.rhrp.in/logo.png)
 - `app.js` — form validation, participant card generation/download, and WhatsApp share link
 - `server.js` — minimal Node.js static server
 

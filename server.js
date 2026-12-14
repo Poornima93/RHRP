@@ -9,12 +9,15 @@ const files = new Map([
   ['/', 'index.html'],
   ['/index.html', 'index.html'],
   ['/styles.css', 'styles.css'],
+  ['/brand.css', 'brand.css'],
   ['/app.js', 'app.js'],
+  ['/assets/rhrp-logo.png', 'assets/rhrp-logo.png'],
 ]);
 const contentTypes = {
   '.html': 'text/html; charset=utf-8',
   '.css': 'text/css; charset=utf-8',
   '.js': 'text/javascript; charset=utf-8',
+  '.png': 'image/png',
 };
 
 createServer(async (request, response) => {
