@@ -20,7 +20,10 @@
 .site-header nav > a:not(.nav-cta):hover { color: #e84d00; }
 .nav-cta { border-color: #e84d00; color: #b63809; }
 .hero { background: linear-gradient(90deg, #ed5a08 0%, #d94400 48.25%, #74210f 48.35%, #69200f 100%); }
-.hero h1, .hero h1 em, .hero h1 i { color: #ffbf1f; }
+.hero h1 em, .hero h1 i { color: #ffd43b; }
+@media (min-width: 681px) {
+  .hero h1 { font-size: clamp(42px, 4.3vw, 59px); }
+}
 .register-intro h2 em, .hero-meta b { color: #ffd43b; }
 .hero-title { color: #fff0d5; }
 .button-primary { background: #ffbf1f; color: #4b200c; }
